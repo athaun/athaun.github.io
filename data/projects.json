@@ -109,28 +109,6 @@
             "thumbnail" : "assets/thumbnails/framed/utrgv-math.png"
         },        
         {
-            "name" : "Ollama UI",
-            "description" : "Yet another web UI I built for fun to familiarize myself with Ollama and local LLMs.",
-            "tags" : ["Web design", "Javascript", "Node", "Express", "EJS", "MongoDB", "Tailwind CSS"],                
-            "links" : [
-                {"GitHub" : "https://github.com/athaun/ollama_ui"},
-                {"Link" : ""},
-                {"YouTube" : ""}
-            ],
-            "thumbnail" : "assets/thumbnails/ollama_ui.png"
-        },
-        {
-            "name" : "Job Application Tracker",
-            "description" : "A replacement for the spreadsheet I was using to track job applications. It is a NodeJS/Express app using MongoDB for the backend.",
-            "tags" : ["Web design", "Javascript", "Node", "Express", "EJS", "MongoDB"],                
-            "links" : [
-                {"GitHub" : "https://github.com/athaun/application_tracker"},
-                {"Link" : ""},
-                {"YouTube" : ""}
-            ],
-            "thumbnail" : "assets/thumbnails/job_tracker.png"
-        },
-        {
             "name": "Haunted Halls of Google",
             "description": "A 2D mini-rpg developed in <a target='_blank' href='azurite-engine.github.io'>my own engine</a>. It was made as a class project in only 11 hours (definitely not because I procrastinated). It features tilemaps, collision detection, and a simple enemies.",
             "tags": ["Java", "Graphics", "File Serialization", "Git"],
@@ -140,51 +118,7 @@
                 {"YouTube": "https://youtu.be/JvHG-foe9pk"}
             ],
             "thumbnail": "assets/thumbnails/google-halls.png"
-        },
-        {
-            "name" : "Credit Inquiry Dispute Handling Application",
-            "description" : "This is a site I worked on during my Software Engineering Internship at General Motors Financial to handle credit inquiries and disputes. It is a .NET MVC based website with a custom built workflow system for call center employees to manage the dispute process.",
-            "tags" : ["Web design", "Javascript", "C#", ".NET MVC", "Oracle SQL", "Azure DevOps", "SCRUM/Agile"],                
-            "links" : [
-                {"GitHub" : ""},
-                {"Link" : ""},
-                {"YouTube" : ""}
-            ],
-            "thumbnail" : "assets/thumbnails/framed/gmf-site.png"
-        },     
-        {
-            "name" : "FABCC",
-            "description" : "FABCC is a resource for players of the card game Flesh and Blood where users can learn to play the game and buy custom built decks from the store. It is a NodeJS/Express based website with a simple Content Management System for administrators to publish pages and intigration with reflowhq to manage the store front.",
-            "tags" : ["Web design", "Javascript", "Node", "Express", "EJS", "MongoDB"],                
-            "links" : [
-                {"GitHub" : "https://github.com/athaun/fabcc"},
-                {"Link" : ""},
-                {"YouTube" : ""}
-            ],
-            "thumbnail" : "assets/thumbnails/framed/fabcc.png"
-        },
-        {
-            "name": "Not Hotdog? (Image Classification)",
-            "description": "Is it a hot dog? This project was made during the first annual frontera hacks hackathon. The inspiration was from the silicon valley (TV show) hot dog or not hot dog app. We learned to never to try setting up a ML environment in 24 hours. The app featured a very professional UI and could classify wether an image was a Hotdog or not with approximately a 60% accuracy. I am happy with that result given the time constraints and the fact that we had to train the model from scratch without any prior experience.",
-            "tags": ["Python", "Tensorflow", "MatPlotLib", "Numpy", "Node", "HTML & CSS"],
-            "links": [
-                {"GitHub": "https://github.com/athaun/not_hotdog" },
-                {"Link": "https://devpost.com/software/not-hotdog-xg84s2"},
-                {"YouTube": "https://youtu.be/ACmydtFDTGs"}
-            ],
-            "thumbnail": "assets/thumbnails/hotdog.png"
-        },
-        {
-            "name" : "Azurite Website",
-            "description" : "This is a website and accompanying documentation site I built for the Azurite Game Engine.",
-            "tags" : ["Javascript", "Web design", "HTML & CSS"],
-            "links" : [
-                {"GitHub" : "https://github.com/azurite-engine/azurite-engine.github.io"},
-                {"Link" : "https://azurite-engine.github.io/"},
-                {"YouTube" : ""}
-            ],
-            "thumbnail" : "assets/thumbnails/framed/azurite-engine.png"
-        },         
+        },              
         {
             "name" : "Multiplayer snake",
             "description" : "A multiplayer snake game developed with a <a target='_blank' href='https://github.com/Echo82'>friend</a>. It utilises sockets to send player data between a client and server.",
@@ -195,50 +129,6 @@
                 {"YouTube" : "https://youtu.be/ErwMwx97KRE"}
             ],
             "thumbnail" : "assets/thumbnails/snake.png"
-        },
-        {
-            "name" : "OurJSEditor.com",
-            "description" : "I contributed to the Open Source project OurJSEditor, revamping the design of the site for improved UX and cleanliness.",
-            "tags" : ["Web design", "CSS", "UX"],
-            "links" : [
-                {"GitHub" : "https://github.com/OurJSEditor/OurJSEditor"},
-                {"Link" : "https://ourjseditor.com/"},
-                {"YouTube" : ""}
-            ],
-            "thumbnail" : "assets/thumbnails/framed/ojse.png"
-        },
-        {
-            "name" : "UKShopper",
-            "description" : "UKShopper is a website that allows users to search for products and compare prices across multiple UK retailers. It is a NodeJS/Express based website with a Content Management System for business owners to publish pages and products. Customers can create an account to post reviews and save products.",
-            "tags" : ["Web design", "Javascript", "Node", "Express", "EJS", "MongoDB"],                
-            "links" : [
-                {"GitHub" : ""},
-                {"Link" : ""},
-                {"YouTube" : ""}
-            ],
-            "thumbnail" : "assets/thumbnails/framed/ukshopper.png"
-        },
-        {
-            "name" : "Stock portfolio tracker",
-            "description" : "NodeJS/Express based website that queries the Finnhub stock API to display stock information and track the total gains/losses in a portfolio. The portfolio data is saved in MongoDB using MongoDB.",
-            "tags" : ["Web design", "Javascript", "Node", "Express", "EJS", "MongoDB"],
-            "links" : [
-                {"GitHub" : "https://github.com/athaun/stock_portfolio_tracker"},
-                {"Link" : ""},
-                {"YouTube" : ""}
-            ],
-            "thumbnail" : "assets/thumbnails/framed/stocks-app.png"
-        },
-        {
-            "name" : "Flask/Socket IO Chat",
-            "description" : "This is a Flask and socket.io based chat application. It supports multiple users and multiple rooms.",
-            "tags" : ["Web design", "Javascript", "Python", "Flask", "Socket.io"],
-            "links" : [
-                {"GitHub" : "https://github.com/athaun/Flask-chat"},
-                {"Link" : ""},
-                {"YouTube" : ""}
-            ],
-            "thumbnail" : "assets/thumbnails/framed/chatapp.png"
         }
     ]
 }
